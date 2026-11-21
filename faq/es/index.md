@@ -97,6 +97,9 @@ lang: es
           <li><a href="#q-delivery-time">¿Puedo cambiar la hora de entrega de las preguntas?</a></li>
           <li><a href="#q-logout">¿Cómo cierro sesión?</a></li>
           <li><a href="#q-transfer-data">¿Cómo transfiero mis datos a un nuevo dispositivo?</a></li>
+          <li><a href="#q-link-sign-in">¿Puedo iniciar sesión en la misma cuenta con Apple y con Google?</a></li>
+          <li><a href="#q-unlink-sign-in">¿Puedo desvincular un método de inicio de sesión que he añadido?</a></li>
+          <li><a href="#q-link-used-by-another">Aparece «Esta cuenta ya se usa en otra cuenta de Riamo y no se puede añadir».</a></li>
           <li><a href="#q-fresh-start-screen">Inicié sesión tras cambiar de dispositivo pero empieza desde cero.</a></li>
           <li><a href="#q-cohabitation">¿Puedo cambiar mi situación de convivencia?</a></li>
           <li><a href="#q-future-anniversary">¿Puedo establecer una fecha futura para un aniversario?</a></li>
@@ -276,6 +279,35 @@ Puedes transferir tus datos iniciando sesión con la misma cuenta que utilizaste
 
 - Si usaste Google para iniciar sesión, inicia sesión con la misma cuenta de Google en ambos dispositivos
 - Si usaste Apple para iniciar sesión, inicia sesión con el mismo Apple ID en ambos dispositivos
+- Si has vinculado Apple y Google, puedes iniciar sesión con cualquiera de los dos métodos vinculados
+
+Si cambias entre iPhone y Android, vincular ambos métodos de inicio de sesión de antemano te permite iniciar sesión con el que te resulte más cómodo en tu nuevo dispositivo.
+
+[Relacionado: ¿Puedo iniciar sesión en la misma cuenta con Apple y con Google?](#q-link-sign-in)
+
+### ¿Puedo iniciar sesión en la misma cuenta con Apple y con Google? {#q-link-sign-in}
+
+Sí. Si añades (vinculas) el otro método de inicio de sesión (Apple / Google) a tu cuenta de Riamo actual, podrás iniciar sesión en la misma cuenta de Riamo con cualquiera de los dos. Todos tus datos, como respuestas, tu habitación y los artículos comprados, se mantienen.
+
+Ve a «Mi página» (parte inferior de la pantalla de inicio) → icono de engranaje (arriba a la derecha) → «Gestionar cuenta» en la sección Ayuda del Menú → «Información de inicio de sesión», toca «+ Añadir» junto al método que quieras añadir e inicia sesión en la pantalla de Apple / Google. Cuando aparezca «Vinculado», habrás terminado.
+
+※ Disponible en la última versión de la app. Si no lo ves, actualiza la app.  
+※ Puedes añadirlo desde iPhone o Android.  
+※ Añadir un método de inicio de sesión no cambia tu suscripción, que sigue vinculada a tu cuenta de App Store / Google Play. ([¿Qué pasa con mi suscripción si cambio de dispositivo?](#q-sub-device-change))
+
+### ¿Puedo desvincular un método de inicio de sesión que he añadido? {#q-unlink-sign-in}
+
+Lo sentimos, pero una vez añadido un método de inicio de sesión, no se puede quitar ni cambiar por otro Apple ID / cuenta de Google.
+
+Todos los métodos vinculados sirven para iniciar sesión en la misma cuenta de Riamo, así que no pasa nada si dejas uno que no uses.
+
+※ «Eliminar cuenta de Riamo» no desvincula Apple ni Google. Elimina tu cuenta de Riamo y todos sus datos, así que no lo uses para desvincular un método de inicio de sesión.
+
+### Aparece «Esta cuenta ya se usa en otra cuenta de Riamo y no se puede añadir». {#q-link-used-by-another}
+
+Este mensaje aparece cuando el Apple ID / la cuenta de Google que intentas añadir ya se ha usado para crear otra cuenta de Riamo. No es posible unir cuentas de Riamo distintas en una sola.
+
+Añade otro Apple ID / otra cuenta de Google que no se haya usado en Riamo, o sigue usando tu método de inicio de sesión actual.
 
 ### Inicié sesión tras cambiar de dispositivo pero empieza desde cero. {#q-fresh-start-screen}
 
@@ -329,11 +361,14 @@ La hora de entrega programada se basa en la zona horaria del destinatario. Por e
 
 En Riamo no utilizamos un sistema de "darse de baja". En su lugar, puedes eliminar tu cuenta directamente desde la aplicación:
 
-«Mi página» (parte inferior de la pantalla de inicio) → icono de engranaje (arriba a la derecha) → Gestionar cuenta en la sección Ayuda del Menú → «Eliminar cuenta»
+«Mi página» (parte inferior de la pantalla de inicio) → icono de engranaje (arriba a la derecha) → Gestionar cuenta en la sección Ayuda del Menú → «Eliminar cuenta de Riamo»
 
 Ten en cuenta que, al eliminar tu cuenta, todos tus datos de respuestas serán borrados y no será posible recuperarlos posteriormente. Además, las suscripciones no se cancelan automáticamente. Debes completar el proceso de cancelación por separado.
 
-[Relacionado: ¿Cómo puedo cancelar mi suscripción?](#suscripcion)
+※ Eliminar tu cuenta no desvincula Apple ni Google. Ten en cuenta que los métodos de inicio de sesión no se pueden desvincular.
+
+[Relacionado: ¿Cómo puedo cancelar mi suscripción?](#suscripcion)  
+[Relacionado: ¿Puedo desvincular un método de inicio de sesión que he añadido?](#q-unlink-sign-in)
 
 ### ¿Cómo me desvinculo de mi pareja? {#q-unpair}
 

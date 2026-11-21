@@ -97,6 +97,9 @@ lang: en
           <li><a href="#q-delivery-time">Can I change the question delivery time?</a></li>
           <li><a href="#q-logout">How do I log out?</a></li>
           <li><a href="#q-transfer-data">How do I transfer my data to a new device?</a></li>
+          <li><a href="#q-link-sign-in">Can I sign in to the same account with both Apple and Google?</a></li>
+          <li><a href="#q-unlink-sign-in">Can I unlink a sign-in method I've added?</a></li>
+          <li><a href="#q-link-used-by-another">I see "This account is already used by another Riamo account and can't be added."</a></li>
           <li><a href="#q-fresh-start-screen">I signed in after a device change but it's starting from scratch. Why?</a></li>
           <li><a href="#q-cohabitation">Can I change my cohabitation status?</a></li>
           <li><a href="#q-future-anniversary">Can I set a future date for an anniversary?</a></li>
@@ -276,8 +279,37 @@ You can transfer your data by logging in with the same account you used on your 
 
 - If you signed in using Google, please log in with the same Google account on both devices
 - If you signed in using Apple, please log in with the same Apple ID on both devices
+- If you have linked both Apple and Google, you can sign in with either linked method
+
+If you are switching between iPhone and Android, linking both sign-in methods beforehand lets you sign in with whichever method is easier on your new device.
+
+[Related: Can I sign in to the same account with both Apple and Google?](#q-link-sign-in)
 
 [Reference: If I change my device during the subscription period, will the subscription carry over?](#subscription)
+
+### Can I sign in to the same account with both Apple and Google? {#q-link-sign-in}
+
+Yes. By adding (linking) the other sign-in method (Apple / Google) to your current Riamo account, you can sign in to the same Riamo account with either one. All your data, such as answers, your room, and purchased items, stays the same.
+
+Go to "My page" at the bottom of the home screen → gear icon (top right) → "Manage Account" in the Support section of the Menu → "Sign-in Information", tap "+ Add" next to the method you want to add, and sign in on the Apple / Google screen. When it shows "Linked", you're all set.
+
+※ This is available in the latest version of the app. If you don't see it, please update the app.  
+※ You can add it from either iPhone or Android.  
+※ Adding a sign-in method does not change your subscription, which stays tied to your App Store / Google Play account. ([What happens to my subscription when I change devices?](#q-sub-device-change))
+
+### Can I unlink a sign-in method I've added? {#q-unlink-sign-in}
+
+We're sorry, but once a sign-in method has been added, it cannot be removed or changed to a different Apple ID / Google account.
+
+Every linked sign-in method can be used to sign in to the same Riamo account, so it's fine to leave a method you don't use as it is.
+
+※ "Delete Riamo Account" does not unlink Apple or Google. It deletes your Riamo account and all of its data, so please do not use it to unlink a sign-in method.
+
+### I see "This account is already used by another Riamo account and can't be added." {#q-link-used-by-another}
+
+This message appears when the Apple ID / Google account you tried to add has already been used to create a different Riamo account. Separate Riamo accounts cannot be merged into one.
+
+Please add a different Apple ID / Google account that hasn't been used with Riamo, or keep using your current sign-in method.
 
 ### I signed in after a device change but it's starting from scratch. Why? {#q-fresh-start-screen}
 
@@ -331,11 +363,14 @@ The scheduled delivery time is based on the recipient's time zone. For example, 
 
 In Riamo, you can delete your account directly from within the app:
 
-"My page" at the bottom of the home screen → gear icon (top right) → "Manage Account" in the Support section of the Menu → "Delete Account"
+"My page" at the bottom of the home screen → gear icon (top right) → "Manage Account" in the Support section of the Menu → "Delete Riamo Account"
 
 Please note that once your account is deleted, all of your answer data will also be deleted and cannot be restored. Also, subscriptions are not automatically canceled. Please complete the cancellation process separately.
 
-[Related: How do I cancel my subscription?](#subscription)
+※ Deleting your account does not unlink Apple or Google. Please note that sign-in methods cannot be unlinked.
+
+[Related: How do I cancel my subscription?](#subscription)  
+[Related: Can I unlink a sign-in method I've added?](#q-unlink-sign-in)
 
 ### How do I unpair from my partner? {#q-unpair}
 
