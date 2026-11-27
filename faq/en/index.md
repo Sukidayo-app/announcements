@@ -92,6 +92,14 @@ lang: en
     </li>
     <li>
       <details>
+        <summary>📰 Monthly letter</summary>
+        <ul>
+          <li><a href="#q-monthly-letter-not-received">I haven't received a Monthly letter.</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
         <summary>🛠 Settings &amp; Features</summary>
         <ul>
           <li><a href="#q-delivery-time">Can I change the question delivery time?</a></li>
@@ -258,6 +266,20 @@ You can upload memories for the current month starting from the 1st of each mont
 You can edit the photos and "Leave a little note." Go to "Album" at the bottom of the home screen → select the memory, and tap the edit icon (pencil) in the top right. Comments cannot be edited.
 
 Photos you added yourself can also be deleted by long-pressing the photo and selecting "Delete this photo" from the menu. Photos added by your partner cannot be deleted.
+
+---
+
+## 📰 Monthly letter {#monthly-letter}
+
+### I haven't received a Monthly letter. {#q-monthly-letter-not-received}
+
+Your Monthly letter for the previous month arrives on the 1st of each month, between 9:00 and 9:59 a.m. You can read it from "My page" at the bottom of the home screen → "Monthly letter".
+
+If you didn't answer many Q&A questions in a month, that month's issue is skipped and no Monthly letter is sent. It's sent when you received 8 or more Q&A questions that month, or 5 or more plus a completed couple quiz or a completed Wishlist item. In the Q&A, the next question arrives once both of you have answered.
+
+It also isn't sent for the month you paired up if these conditions aren't met, or while you're unpaired.
+
+Even with push notifications turned off, you can read it from My page or "Notifications" at the top of the home screen. If you meet the conditions but still haven't received it, please contact us via Menu → Contact Us.
 
 ---
 

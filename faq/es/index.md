@@ -92,6 +92,14 @@ lang: es
     </li>
     <li>
       <details>
+        <summary>📰 Carta mensual</summary>
+        <ul>
+          <li><a href="#q-monthly-letter-not-received">No me ha llegado la Carta mensual.</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
         <summary>🛠 Ajustes y funciones</summary>
         <ul>
           <li><a href="#q-delivery-time">¿Puedo cambiar la hora de entrega de las preguntas?</a></li>
@@ -258,6 +266,20 @@ Puedes subir los recuerdos del mes actual desde el día 1 de cada mes. Para aña
 Puedes editar las fotos y «Una nota». Ve a «Álbum» (parte inferior de la pantalla de inicio) → el recuerdo que quieras editar → pulsa el icono de edición (arriba a la derecha). Los comentarios no pueden editarse.
 
 Las fotos que hayas añadido tú también pueden eliminarse manteniendo pulsada la foto y eligiendo «Eliminar esta foto» en el menú. Las fotos añadidas por tu pareja no pueden eliminarse.
+
+---
+
+## 📰 Carta mensual {#carta-mensual}
+
+### No me ha llegado la Carta mensual. {#q-monthly-letter-not-received}
+
+La Carta mensual del mes anterior llega el día 1 de cada mes, entre las 9:00 y las 9:59 de la mañana. Podéis leerla desde «Mi página» (parte inferior de la pantalla de inicio) → «Carta mensual».
+
+Si ese mes hubo pocas preguntas diarias, la edición de ese mes no se publica y no llega ninguna Carta mensual. Llega cuando ese mes recibisteis 8 o más preguntas diarias, o 5 o más junto con un test en pareja completado o un deseo de la lista cumplido. En las preguntas diarias, la siguiente pregunta llega cuando los dos habéis respondido.
+
+Tampoco llega en el mes en que os emparejasteis si no se cumplen estas condiciones, ni mientras no estéis emparejados.
+
+Aunque tengáis desactivadas las notificaciones push, podéis leerla desde Mi página o desde «Notificaciones» en la parte superior de la pantalla de inicio. Si cumplís las condiciones y aun así no os ha llegado, contactad con nosotros desde Menú → «Contacto».
 
 ---
 
