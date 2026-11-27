@@ -75,6 +75,7 @@ lang: es
         <ul>
           <li><a href="#q-see-results">¿Cómo veo los resultados?</a></li>
           <li><a href="#q-edit-answer">Respondí por error. ¿Puedo volver a hacerlo?</a></li>
+          <li><a href="#q-quiz-draft">¿Puedo guardar mis respuestas del Test de pareja a medias?</a></li>
           <li><a href="#q-comment-notification">¿Mi pareja recibirá una notificación cuando comente una respuesta?</a></li>
           <li><a href="#q-partner-only-question">Mi pareja recibió la última pregunta pero yo no.</a></li>
           <li><a href="#q-past-answers-missing">Mis respuestas y resultados anteriores han desaparecido.</a></li>
@@ -240,7 +241,11 @@ Los resultados se muestran cuando ambos habéis respondido. Si respondes primero
 
 Las respuestas de Preguntas pueden editarse más tarde. Las respuestas del Test de pareja pueden editarse mientras tu pareja todavía no haya respondido. Una vez que ambos hayáis respondido, ya no se pueden cambiar, así que podéis usar los comentarios o hablarlo en persona.
 
-※ La edición de respuestas del Test de pareja está disponible en la última versión de la app.
+### ¿Puedo guardar mis respuestas del Test de pareja a medias? {#q-quiz-draft}
+
+Sí. Tus respuestas del Test de pareja se guardan cada vez que respondes una pregunta, así que puedes continuar más tarde. Ve a «Tests en curso» en la lista de Tests de pareja y pulsa «Continuar».
+
+※ Las respuestas a medias solo se guardan en tu dispositivo. Ten en cuenta que se perderán si cierras sesión, eliminas tu cuenta, reinstalas la app o cambias de dispositivo.
 
 ### ¿Mi pareja recibirá una notificación cuando comente una respuesta? {#q-comment-notification}
 
@@ -260,7 +265,7 @@ Puede ocurrir temporalmente por congestión de red. Vuelve a abrir la app. Si pe
 
 ### ¿Cuándo puedo empezar a añadir el recuerdo de este mes? {#q-memory-when}
 
-Puedes subir los recuerdos del mes actual desde el día 1 de cada mes. Para añadirlos, ve a «Álbum» (parte inferior de la pantalla de inicio) y pulsa el botón + de «Recuerdos de [mes]». Además, del 25 a las 12:00 hasta el 3 del mes siguiente a las 23:59, si aún no lo has añadido, también aparecerá un aviso en la pantalla de inicio.
+Puedes subir los recuerdos del mes actual desde el día 1 de cada mes. Para añadirlos, ve a «Álbum» (parte inferior de la pantalla de inicio) y pulsa el botón + de «Recuerdos de [mes]». Hacia finales de mes, aparecerá en la pantalla de inicio un banner que te invita a añadir tu recuerdo. Puedes ocultar este banner desactivando «Fotos de recuerdo mensuales» en Ajustes de pareja, dentro de Configuración básica.
 
 ### ¿Puedo editar un recuerdo que ya añadí? {#q-memory-edit}
 
@@ -368,7 +373,9 @@ Los aniversarios se ordenan automáticamente por la fecha más próxima y no pue
 
 ### ¿Puedo editar o eliminar una tarjeta de mensaje que ya se envió? {#q-card-edit}
 
-Las tarjetas de mensaje enviadas no pueden editarse ni eliminarse. Las tarjetas programadas pueden editarse o eliminarse antes de su entrega (incluido el cambio de la foto de portada).
+Puedes editar o cancelar una tarjeta de mensaje enviada mientras tu pareja todavía no la haya abierto. Abre la tarjeta y pulsa «Editar contenido» para cambiarla, o «Cancelar envío» para cancelarla. Una vez que tu pareja la haya abierto, ya no se puede editar ni cancelar.
+
+Las tarjetas programadas pueden editarse o eliminarse antes de su entrega (incluido el cambio de la foto de portada).
 
 ### Mi pareja y yo vivimos lejos. ¿Qué zona horaria se usa para la hora de entrega de las tarjetas? {#q-card-timezone}
 
@@ -384,11 +391,11 @@ En Riamo no utilizamos un sistema de "darse de baja". En su lugar, puedes elimin
 
 «Mi página» (parte inferior de la pantalla de inicio) → icono de engranaje (arriba a la derecha) → Gestionar cuenta en la sección Ayuda del Menú → «Eliminar cuenta de Riamo»
 
-Ten en cuenta que, al eliminar tu cuenta, todos tus datos de respuestas serán borrados y no será posible recuperarlos posteriormente. Además, las suscripciones no se cancelan automáticamente. Debes completar el proceso de cancelación por separado.
+Ten en cuenta que, al eliminar tu cuenta, tus datos, como respuestas y recuerdos, se borran de inmediato y no se pueden recuperar, incluidos los artículos que hayas comprado. Como también se borran los datos que compartís como pareja, tu pareja tampoco podrá seguir usando Riamo. Además, las suscripciones no se cancelan automáticamente. Debes completar el proceso de cancelación por separado.
 
 ※ Eliminar tu cuenta no desvincula Apple ni Google. Ten en cuenta que los métodos de inicio de sesión no se pueden desvincular.
 
-[Relacionado: ¿Cómo puedo cancelar mi suscripción?](#suscripcion)  
+[Relacionado: ¿Cómo puedo cancelar mi suscripción?](#q-sub-cancel)  
 [Relacionado: ¿Puedo desvincular un método de inicio de sesión que he añadido?](#q-unlink-sign-in)
 
 ### ¿Cómo me desvinculo de mi pareja? {#q-unpair}
@@ -401,13 +408,13 @@ Artículos relacionados:
 
 ### ¿Qué pasa si mi pareja elimina su cuenta? {#q-partner-deleted}
 
-Riamo está diseñado para utilizarse por parejas. Una vez disuelta la pareja (tras la eliminación de la cuenta de tu pareja), no podrás utilizar el servicio de forma independiente.
+Riamo está diseñado para utilizarse por parejas. Tras la eliminación de la cuenta de tu pareja, no podrás utilizar el servicio de forma independiente.
 
-Cuando tu pareja elimina su cuenta, aparecerá una notificación en tu pantalla informándote de la eliminación y solicitándote la aprobación para la eliminación de tu cuenta.
+Cuando tu pareja elimina su cuenta, se borran los datos que compartíais como pareja y en tu app aparece la pantalla «La cuenta de tu pareja ha sido eliminada.». Para empezar a usar Riamo con una nueva pareja, pulsa «Volver a empezar de cero» para eliminar tu cuenta y regístrate de nuevo. Ten en cuenta que, si tienes una suscripción, no se cancela automáticamente al eliminar tu cuenta.
 
 Por ejemplo, en el caso de una pareja A y B:
 - La persona A elimina su cuenta
-- Aparecerá una notificación en la pantalla de Riamo de B informándole de la eliminación de la cuenta de A y solicitando el consentimiento de B para eliminar su propia cuenta, ya que no será posible seguir utilizándola en el futuro
+- En la app Riamo de B aparece una pantalla que le informa de la eliminación de la cuenta de A y le solicita su consentimiento para eliminar su propia cuenta, ya que no será posible seguir utilizándola
 
 ---
 
@@ -434,7 +441,7 @@ Desde «Mi página» (parte inferior de la pantalla de inicio) → «Ver plan» 
 
 ### ¿Cómo cancelo mi suscripción? {#q-sub-cancel}
 
-Esto debe hacerse a través de Google Play o la App Store, no dentro de la aplicación Riamo. Para obtener más información, consulta las páginas siguientes.
+La cancelación se hace en Google Play o en la App Store, donde te suscribiste. También puedes abrir la pantalla de gestión de la tienda desde «Mi página» en Riamo → «Ver plan» → «Gestionar plan». Para obtener más información, consulta las páginas siguientes.
 
 - [Cancelar, pausar o cambiar una suscripción de Google Play (Centro de ayuda de Google Play)](https://support.google.com/googleplay/answer/7018481)
 - [Cómo cancelar una suscripción en Apple (Soporte técnico de Apple)](https://support.apple.com/es-es/118428)
@@ -506,7 +513,9 @@ Con los Puntos Riamo que acumuléis, podéis comprar en la tienda los muebles, p
 
 ### ¿Puedo comprar varias unidades del mismo mueble? {#q-furniture-multiple}
 
-Los muebles sin variaciones de color (como guirnaldas o plantas de interior) pueden comprarse más de una vez. Los muebles con variaciones de color solo pueden comprarse una vez.
+Puedes comprar el mismo mueble varias veces. Los muebles con variaciones de color también pueden comprarse varias veces en el mismo color. Los papeles pintados y los suelos se compran una vez por color.
+
+※ Si tu app no está actualizada, los muebles con variaciones de color solo pueden comprarse una vez por color.
 
 ### ¿Los cambios de decoración se reflejan también en la habitación de mi pareja? {#q-room-shared}
 
@@ -520,7 +529,7 @@ Si un mueble para dos, como la Cama doble o un Sofá para dos, está colocado ju
 
 ### ¿Puedo cancelar o devolver un mueble que he comprado? {#q-furniture-refund}
 
-Por el momento, no hay funciones para cancelar compras, hacer devoluciones ni revender muebles. Ten en cuenta que, aunque compres por error más unidades de un mueble que puede comprarse varias veces, la compra no se puede cancelar.
+Por el momento, no hay funciones para cancelar compras, hacer devoluciones ni revender muebles. Ten en cuenta que, aunque compres por error más unidades, la compra no se puede cancelar.
 
 ### ¿Se añadirán los muebles que he solicitado? {#q-furniture-request}
 

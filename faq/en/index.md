@@ -75,6 +75,7 @@ lang: en
         <ul>
           <li><a href="#q-see-results">How do I see the results?</a></li>
           <li><a href="#q-edit-answer">I answered by mistake. Can I redo it?</a></li>
+          <li><a href="#q-quiz-draft">Can I save my Couple Quiz answers partway through?</a></li>
           <li><a href="#q-comment-notification">Will my partner be notified when I comment on an answer?</a></li>
           <li><a href="#q-partner-only-question">My partner received the latest question but I didn't. What should I do?</a></li>
           <li><a href="#q-past-answers-missing">My past answers and results disappeared. What should I do?</a></li>
@@ -240,7 +241,11 @@ Results are shown once both of you have answered. If you answer first, your part
 
 Q&A answers can be edited later. Couple Quiz answers can be edited as long as your partner hasn't answered yet. Once you've both answered, they can no longer be changed, so you can use the comment feature or talk it over in person.
 
-※ Editing Couple Quiz answers is available in the latest version of the app.
+### Can I save my Couple Quiz answers partway through? {#q-quiz-draft}
+
+Yes. Your Couple Quiz answers are saved each time you answer a question, so you can continue later. Go to "Quizzes in progress" in the Couple Quiz list and tap "Resume".
+
+※ Answers in progress are saved only on your device. Please note that they will be lost if you log out, delete your account, reinstall the app, or change devices.
 
 ### Will my partner be notified when I comment on an answer? {#q-comment-notification}
 
@@ -260,7 +265,7 @@ This can happen temporarily due to network congestion. Try reopening the app aft
 
 ### When can I start adding this month's memory? {#q-memory-when}
 
-You can upload memories for the current month starting from the 1st of each month. Go to "Album" at the bottom of the home screen and tap the + button on "Memories from [month]" to add them. If you haven't added one yet, a reminder will also appear on the home screen from the 25th at 12:00 until the 3rd of the following month at 23:59.
+You can upload memories for the current month starting from the 1st of each month. Go to "Album" at the bottom of the home screen and tap the + button on "Memories from [month]" to add them. Toward the end of the month, a banner encouraging you to add a memory will appear on the home screen. You can hide this banner by turning off "Monthly Memory Photos" under "Couple Settings" in Basic settings.
 
 ### Can I edit a memory I already added? {#q-memory-edit}
 
@@ -370,7 +375,9 @@ Anniversaries are automatically sorted by the nearest upcoming date and cannot b
 
 ### Can I edit or delete a message card that has already been sent? {#q-card-edit}
 
-Sent message cards cannot be edited or deleted. Scheduled cards can be edited or deleted before they are delivered (including changing the cover photo).
+You can edit or cancel a sent message card as long as your partner hasn't opened it yet. Open the card and tap "Edit content" to make changes, or "Cancel sending" to cancel it. Once your partner has opened the card, it can no longer be edited or canceled.
+
+Scheduled cards can be edited or deleted before they are delivered (including changing the cover photo).
 
 ### My partner and I live far apart. What time zone is used for the message card delivery time? {#q-card-timezone}
 
@@ -386,11 +393,11 @@ In Riamo, you can delete your account directly from within the app:
 
 "My page" at the bottom of the home screen → gear icon (top right) → "Manage Account" in the Support section of the Menu → "Delete Riamo Account"
 
-Please note that once your account is deleted, all of your answer data will also be deleted and cannot be restored. Also, subscriptions are not automatically canceled. Please complete the cancellation process separately.
+Please note that once your account is deleted, your data, such as answers and memories, is deleted immediately and cannot be restored, including items you have purchased. Because the data you share as a couple is also deleted, your partner will no longer be able to use Riamo either. Also, subscriptions are not automatically canceled. Please complete the cancellation process separately.
 
 ※ Deleting your account does not unlink Apple or Google. Please note that sign-in methods cannot be unlinked.
 
-[Related: How do I cancel my subscription?](#subscription)  
+[Related: How do I cancel my subscription?](#q-sub-cancel)  
 [Related: Can I unlink a sign-in method I've added?](#q-unlink-sign-in)
 
 ### How do I unpair from my partner? {#q-unpair}
@@ -405,11 +412,11 @@ Related:
 
 Riamo is designed for use in pairs. After your partner deletes their account, you cannot use the service alone.
 
-When your partner deletes their account, a notification will appear on your screen informing you and requesting your approval to delete your own account.
+When your partner deletes their account, the data you shared as a couple is deleted, and a "Your partner's account has been deleted" screen appears in your app. To start using Riamo with a new partner, tap "Delete and Re-register" to delete your own account, and then sign up again. Please note that if you have a subscription, it is not automatically canceled when you delete your account.
 
 For example, in the case of a couple A and B:
 - Person A deletes their account
-- A notification appears on B's Riamo screen informing them of A's account deletion and requesting B's consent to delete their own account, as the service can no longer be used
+- A screen appears in B's Riamo app informing them of A's account deletion and requesting B's consent to delete their own account, as the service can no longer be used
 
 ---
 
@@ -438,7 +445,7 @@ Go to "My page" at the bottom of the home screen and tap "View plan" on the Riam
 
 ### How do I cancel my subscription? {#q-sub-cancel}
 
-Cancellation must be done through Google Play or the App Store, not within the Riamo app. For details, please check below.
+Cancellation is done through Google Play or the App Store, wherever you subscribed. You can also open the store's subscription management screen from "My page" in Riamo → "View plan" → "Manage plan". For details, please check below.
 
 - [Canceling, pausing, or changing a Google Play subscription (Google Play Help Center)](https://support.google.com/googleplay/answer/7018481)
 - [How to cancel a subscription on Apple (Apple Support)](https://support.apple.com/en-us/118428)
@@ -510,7 +517,9 @@ You can use the Riamo Points you've saved to buy any furniture, wallpaper, or fl
 
 ### Can I buy more than one of the same furniture? {#q-furniture-multiple}
 
-Furniture without color variations (such as garlands and houseplants) can be bought more than once. Furniture with color variations can be bought only once.
+You can buy the same furniture more than once. Furniture with color variations can also be bought repeatedly in the same color. Wallpapers and floors can be bought once per color.
+
+※ If your app is not up to date, furniture with color variations can be bought only once per color.
 
 ### Does redecorating also change my partner's room? {#q-room-shared}
 
@@ -524,7 +533,7 @@ If furniture for two, such as the Double Bed or a Loveseat, is placed right at t
 
 ### Can I cancel or return furniture I bought? {#q-furniture-refund}
 
-Canceling, returning, or reselling purchases is not currently available. Please note that even if you accidentally buy extra copies of furniture that can be bought more than once, the purchase cannot be canceled.
+Canceling, returning, or reselling purchases is not currently available. Please note that even if you accidentally buy extra copies, the purchase cannot be canceled.
 
 ### Will the furniture I requested be added? {#q-furniture-request}
 
