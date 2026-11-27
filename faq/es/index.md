@@ -94,7 +94,8 @@ lang: es
       <details>
         <summary>📰 Carta mensual</summary>
         <ul>
-          <li><a href="#q-monthly-letter-not-received">No me ha llegado la Carta mensual.</a></li>
+          <li><a href="#q-monthly-letter-not-received">No me ha llegado la «Carta mensual». ¿Por qué?</a></li>
+          <li><a href="#q-monthly-letter-suspended">La «Carta mensual» casi siempre aparece como edición no publicada. ¿Por qué?</a></li>
         </ul>
       </details>
     </li>
@@ -271,15 +272,13 @@ Las fotos que hayas añadido tú también pueden eliminarse manteniendo pulsada 
 
 ## 📰 Carta mensual {#carta-mensual}
 
-### No me ha llegado la Carta mensual. {#q-monthly-letter-not-received}
+### No me ha llegado la «Carta mensual». ¿Por qué? {#q-monthly-letter-not-received}
 
-La Carta mensual del mes anterior llega el día 1 de cada mes, entre las 9:00 y las 9:59 de la mañana. Podéis leerla desde «Mi página» (parte inferior de la pantalla de inicio) → «Carta mensual».
+La Carta mensual recoge cómo habéis pasado juntos el mes anterior. Es posible que no se publique si, por ejemplo, empezasteis a usar Riamo a finales del mes anterior.
 
-Si ese mes hubo pocas preguntas diarias, la edición de ese mes no se publica y no llega ninguna Carta mensual. Llega cuando ese mes recibisteis 8 o más preguntas diarias, o 5 o más junto con un test en pareja completado o un deseo de la lista cumplido. En las preguntas diarias, la siguiente pregunta llega cuando los dos habéis respondido.
+### La «Carta mensual» casi siempre aparece como edición no publicada. ¿Por qué? {#q-monthly-letter-suspended}
 
-Tampoco llega en el mes en que os emparejasteis si no se cumplen estas condiciones, ni mientras no estéis emparejados.
-
-Aunque tengáis desactivadas las notificaciones push, podéis leerla desde Mi página o desde «Notificaciones» en la parte superior de la pantalla de inicio. Si cumplís las condiciones y aun así no os ha llegado, contactad con nosotros desde Menú → «Contacto».
+Que se publique o no la Carta mensual depende de cómo hayáis usado Riamo durante el mes anterior. Cuanto más uséis Riamo, más temas tendrá vuestra Carta mensual, así que os animamos a aprovechar Riamo al máximo.
 
 ---
 

@@ -94,7 +94,8 @@ lang: en
       <details>
         <summary>📰 Monthly letter</summary>
         <ul>
-          <li><a href="#q-monthly-letter-not-received">I haven't received a Monthly letter.</a></li>
+          <li><a href="#q-monthly-letter-not-received">I didn't receive a Monthly letter. Why?</a></li>
+          <li><a href="#q-monthly-letter-suspended">My Monthly letter keeps being skipped. Why?</a></li>
         </ul>
       </details>
     </li>
@@ -271,15 +272,13 @@ Photos you added yourself can also be deleted by long-pressing the photo and sel
 
 ## 📰 Monthly letter {#monthly-letter}
 
-### I haven't received a Monthly letter. {#q-monthly-letter-not-received}
+### I didn't receive a Monthly letter. Why? {#q-monthly-letter-not-received}
 
-Your Monthly letter for the previous month arrives on the 1st of each month, between 9:00 and 9:59 a.m. You can read it from "My page" at the bottom of the home screen → "Monthly letter".
+Your Monthly letter is a record of how the two of you spent the previous month. It may not be published if, for example, you started using Riamo near the end of the previous month.
 
-If you didn't answer many Q&A questions in a month, that month's issue is skipped and no Monthly letter is sent. It's sent when you received 8 or more Q&A questions that month, or 5 or more plus a completed couple quiz or a completed Wishlist item. In the Q&A, the next question arrives once both of you have answered.
+### My Monthly letter keeps being skipped. Why? {#q-monthly-letter-suspended}
 
-It also isn't sent for the month you paired up if these conditions aren't met, or while you're unpaired.
-
-Even with push notifications turned off, you can read it from My page or "Notifications" at the top of the home screen. If you meet the conditions but still haven't received it, please contact us via Menu → Contact Us.
+Whether a Monthly letter is published depends on how the two of you used Riamo during the previous month. The more you use Riamo, the more topics your Monthly letter will be packed with, so we hope you'll make the most of Riamo together.
 
 ---
 
