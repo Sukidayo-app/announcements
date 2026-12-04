@@ -34,7 +34,8 @@ La Empresa utilizará la información personal de los usuarios para los siguient
 12. Notificación de cambios en esta Política de privacidad y otros anuncios importantes
 13. Implementación de recomendaciones (procesamiento automatizado) para optimizar las preguntas y el contenido mostrado en función del historial de uso y las respuestas de los usuarios.
 14. Crear datos estadísticos de forma que no se identifique a las personas en relación con este servicio.
-15. Otros usos necesarios para la prestación de este servicio
+15. Elaborar cada mes un repaso de la pareja en la «Carta mensual», a partir de los registros que ambos han dejado en el Servicio
+16. Otros usos necesarios para la prestación de este servicio
 
 ## Adquisición adecuada de información personal
 
@@ -59,6 +60,14 @@ Podemos utilizar servicios de gestión de pagos como RevenueCat, Inc. para la pr
 ## Análisis automático y optimización de la información
 
 La empresa puede realizar un procesamiento automatizado (recomendaciones) para optimizar el contenido de las preguntas y la información mostrada en función del historial de uso del usuario, sus respuestas, etc., con el objetivo de mejorar la experiencia del usuario. Este procesamiento no produce efectos legales ni efectos similares significativos sobre ninguna persona en concreto.
+
+## Uso de la IA en la «Carta mensual»
+
+La «Carta mensual» es una función en la que una IA elabora automáticamente, una vez al mes, un repaso del mes a partir de los registros que ambos han dejado en el Servicio. Utiliza, entre otros, las respuestas a las preguntas y al Test de pareja junto con sus comentarios, los registros de la Lista de deseos y los textos y fotos de los recuerdos.
+
+La Empresa envía la información necesaria para elaborar la carta a un servicio externo de IA (la API de OpenAI) prestado por OpenAI OpCo, LLC, en Estados Unidos, a quien se encarga este tratamiento. Para poner un título a una foto que aparece en la carta, se envía la propia foto. No se envían todas las fotos de la aplicación.
+
+OpenAI no utiliza los datos enviados a través de su API para entrenar ni mejorar sus modelos, salvo que la empresa que utiliza la API active expresamente el intercambio de datos. La Empresa no comparte los datos enviados para la «Carta mensual» con fines de entrenamiento o mejora de modelos. No obstante, parte del contenido enviado puede incluirse en los registros de OpenAI para la prevención de usos indebidos y, con la configuración predeterminada de OpenAI, conservarse durante un máximo de 30 días. Puede conservarse durante más tiempo cuando lo exija la ley, entre otros casos. Para más información, consulte [el tratamiento de los datos de la API de OpenAI](https://developers.openai.com/api/docs/guides/your-data).
 
 ## Realización de entrevistas
 
