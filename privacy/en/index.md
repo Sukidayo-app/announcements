@@ -34,7 +34,8 @@ The Company uses users' personal information for the following purposes.
 12. Notification of changes to this Privacy Policy and other important announcements
 13. Implementation of recommendations (automated processing) to optimize questions and displayed content based on user usage history and responses
 14. To create statistical data processed into a form that cannot identify individuals in connection with this service
-15. Other uses necessary for providing this service
+15. To create a monthly look back for the two of you through the "Monthly letter," based on the records you have left in the Service
+16. Other uses necessary for providing this service
 
 ## Proper Acquisition of Personal Information
 
@@ -59,6 +60,14 @@ We may use payment management services such as RevenueCat, Inc. to provide and m
 ## Automatic Analysis and Optimization of Information
 
 To enhance the user experience, the Company may perform automated processing (recommendations) to optimize question content and displayed information based on user usage history, responses, and other data. This processing does not produce legal effects or similarly significant effects on any specific individual.
+
+## Use of AI in the Monthly Letter
+
+The "Monthly letter" is a feature in which AI automatically creates, once a month, a look back at the previous month based on the records the two of you have left in the Service. It uses your answers to Q&A and Couple Quizzes and related comments, your Wishlist records, and the text and photos of your memories, among other records.
+
+The Company sends the information needed to create the letter to an external AI service (the OpenAI API) provided by OpenAI OpCo, LLC in the United States, to which we entrust this processing. When adding a caption to a photo featured in the letter, we send the photo itself. We do not send all of the photos in the app.
+
+OpenAI does not use data sent through its API to train or improve its models unless the business using the API explicitly opts in to data sharing. The Company does not share data sent for the Monthly letter for model training or improvement. However, part of the content sent may be included in OpenAI's abuse monitoring logs and, under OpenAI's default settings, retained for up to 30 days. It may be retained longer where required by law or in similar cases. For details, please see [OpenAI's API data usage policies](https://developers.openai.com/api/docs/guides/your-data).
 
 ## Conducting Interviews
 
