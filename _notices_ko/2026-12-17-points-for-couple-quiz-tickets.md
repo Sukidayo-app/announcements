@@ -17,6 +17,8 @@ Riamo를 이용해 주셔서 감사합니다. 이제 **두 사람이 함께 모�
 
 교환한 티켓은 두 사람이 함께 쓸 수 있고, 궁금한 커플 진단 테마를 여는 데 사용할 수 있어요.
 
+<img width="360" style="max-width: 100%; height: auto;" alt="리아모 포인트로 교환할 수 있는 티켓 구매 화면" src="{{ site.baseurl }}/assets/notice/points-for-couple-quiz-tickets/ticket-store_ko.png" />
+
 의견이나 제안이 있다면 앱 내 **‘의견 보내기’**를 통해 들려주세요.
 
 ## 참고

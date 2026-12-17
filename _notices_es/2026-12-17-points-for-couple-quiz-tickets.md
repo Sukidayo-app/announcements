@@ -17,6 +17,8 @@ Gracias por usar Riamo. ¡Ahora pueden **canjear los Puntos Riamo que han acumul
 
 El ticket es compartido: cualquiera de los dos puede usarlo para desbloquear un tema de test de pareja.
 
+<img width="360" style="max-width: 100%; height: auto;" alt="Pantalla de compra de tickets con la opción Canjear con Puntos Riamo" src="{{ site.baseurl }}/assets/notice/points-for-couple-quiz-tickets/ticket-store_es.png" />
+
 Si tienes comentarios o sugerencias, cuéntanos en el **«Buzón de sugerencias»** de la app.
 
 ## Nota

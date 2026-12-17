@@ -17,6 +17,8 @@ Thanks for using Riamo. You can now **exchange the Riamo Points you've earned to
 
 You and your partner share the ticket and can use it to unlock a Couple Quiz theme.
 
+<img width="360" style="max-width: 100%; height: auto;" alt="Ticket purchase sheet showing Exchange with Riamo Points" src="{{ site.baseurl }}/assets/notice/points-for-couple-quiz-tickets/ticket-store_en.png" />
+
 Have feedback or suggestions? Let us know through the **Idea Box** in the app.
 
 ## Note

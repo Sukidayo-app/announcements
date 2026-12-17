@@ -17,6 +17,8 @@ published: true
 
 交換したチケットはふたりで共有でき、気になるカップル診断のテーマを解放するのに使えます。
 
+<img width="360" style="max-width: 100%; height: auto;" alt="リアモポイントで交換できるチケット購入シート" src="{{ site.baseurl }}/assets/notice/points-for-couple-quiz-tickets/ticket-store_ja.png" />
+
 ご感想やご要望があれば、アプリ内の **「ご意見ボックス」** からお聞かせください。
 
 ## 備考
