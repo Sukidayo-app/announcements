@@ -76,6 +76,7 @@ lang: en
           <li><a href="#q-see-results">How do I see the results?</a></li>
           <li><a href="#q-edit-answer">I answered by mistake. Can I redo it?</a></li>
           <li><a href="#q-quiz-draft">Can I save my Couple Quiz answers partway through?</a></li>
+          <li><a href="#q-quiz-point-exchange">Can I exchange Riamo Points for Couple Quiz tickets?</a></li>
           <li><a href="#q-comment-notification">Will my partner be notified when I comment on an answer?</a></li>
           <li><a href="#q-partner-only-question">My partner received the latest question but I didn't. What should I do?</a></li>
           <li><a href="#q-past-answers-missing">My past answers and results disappeared. What should I do?</a></li>
@@ -246,6 +247,10 @@ Q&A answers can be edited later. Couple Quiz answers can be edited as long as yo
 Yes. Your Couple Quiz answers are saved each time you answer a question, so you can continue later. Go to "Quizzes in progress" in the Couple Quiz list and tap "Resume".
 
 ※ Answers in progress are saved only on your device. Please note that they will be lost if you log out, delete your account, reinstall the app, or change devices.
+
+### Can I exchange Riamo Points for Couple Quiz tickets? {#q-quiz-point-exchange}
+
+Yes. On the Couple Quizzes screen, tap your ticket balance and select "Exchange with Riamo Points." The exchange uses the Riamo Points you've earned together, and you share the tickets with your partner.
 
 ### Will my partner be notified when I comment on an answer? {#q-comment-notification}
 

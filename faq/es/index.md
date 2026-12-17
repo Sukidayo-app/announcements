@@ -76,6 +76,7 @@ lang: es
           <li><a href="#q-see-results">¿Cómo veo los resultados?</a></li>
           <li><a href="#q-edit-answer">Respondí por error. ¿Puedo volver a hacerlo?</a></li>
           <li><a href="#q-quiz-draft">¿Puedo guardar mis respuestas del Test de pareja a medias?</a></li>
+          <li><a href="#q-quiz-point-exchange">¿Puedo canjear Puntos Riamo por tickets para el test de pareja?</a></li>
           <li><a href="#q-comment-notification">¿Mi pareja recibirá una notificación cuando comente una respuesta?</a></li>
           <li><a href="#q-partner-only-question">Mi pareja recibió la última pregunta pero yo no.</a></li>
           <li><a href="#q-past-answers-missing">Mis respuestas y resultados anteriores han desaparecido.</a></li>
@@ -246,6 +247,10 @@ Las respuestas de Preguntas pueden editarse más tarde. Las respuestas del Test 
 Sí. Tus respuestas del Test de pareja se guardan cada vez que respondes una pregunta, así que puedes continuar más tarde. Ve a «Tests en curso» en la lista de Tests de pareja y pulsa «Continuar».
 
 ※ Las respuestas a medias solo se guardan en tu dispositivo. Ten en cuenta que se perderán si cierras sesión, eliminas tu cuenta, reinstalas la app o cambias de dispositivo.
+
+### ¿Puedo canjear Puntos Riamo por tickets para el test de pareja? {#q-quiz-point-exchange}
+
+Sí. En la pantalla «Test de pareja», toca el saldo de tickets y elige «Canjear con Puntos Riamo». El canje usa los Puntos Riamo que han acumulado juntos, y los tickets se comparten con tu pareja.
 
 ### ¿Mi pareja recibirá una notificación cuando comente una respuesta? {#q-comment-notification}
 
