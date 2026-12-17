@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "【Aviso】Llegan las misiones por tiempo limitado y el canje de tickets 🎉"
-date: 2026-12-17
+date: 2026-12-20
 published: true
 ---
 
@@ -28,8 +28,6 @@ Consulten la lista de misiones para descubrir en qué consiste cada una.
 
 Ya pueden canjear sus Puntos Riamo compartidos por tickets de test de pareja. ✨
 
-> El canje de puntos por tickets seguirá disponible después de que terminen las misiones por tiempo limitado.
-
 1. Abre **Test de pareja** y toca el saldo de tickets en la esquina superior derecha.
 2. En la pantalla de compra de tickets, toca **«Canjear con Puntos Riamo»**.
 3. Revisa cuántos puntos necesitas y toca **«Canjear»** para recibir un ticket.
@@ -37,6 +35,8 @@ Ya pueden canjear sus Puntos Riamo compartidos por tickets de test de pareja. �
 El ticket es compartido: cualquiera de los dos puede usarlo para desbloquear un tema de test de pareja.
 
 <img width="360" style="max-width: 100%; height: auto;" alt="Pantalla de compra de tickets con la opción Canjear con Puntos Riamo" src="{{ site.baseurl }}/assets/notice/points-for-couple-quiz-tickets/ticket-store_es.png" />
+
+> El canje de puntos por tickets seguirá disponible después de que terminen las misiones por tiempo limitado.
 
 Si tienes comentarios o sugerencias, cuéntanos en el **«Buzón de sugerencias»** de la app.
 

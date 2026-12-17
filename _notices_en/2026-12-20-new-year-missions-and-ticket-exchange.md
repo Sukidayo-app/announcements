@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "【Announcement】Limited-time missions and ticket exchange are here 🎉"
-date: 2026-12-17
+date: 2026-12-20
 published: true
 ---
 
@@ -28,8 +28,6 @@ See what each mission is about in the mission list.
 
 You can now exchange the Riamo Points you've saved up together for Couple Quiz tickets. ✨
 
-> You can exchange points for tickets anytime, even after the limited-time missions end.
-
 1. Open **Couple Quizzes** and tap your ticket balance in the top-right corner.
 2. On the ticket purchase screen, tap **Exchange with Riamo Points**.
 3. Check how many points are needed, then tap **Exchange** to get one ticket.
@@ -37,6 +35,8 @@ You can now exchange the Riamo Points you've saved up together for Couple Quiz t
 You and your partner share the ticket and can use it to unlock a Couple Quiz theme.
 
 <img width="360" style="max-width: 100%; height: auto;" alt="Ticket purchase sheet showing Exchange with Riamo Points" src="{{ site.baseurl }}/assets/notice/points-for-couple-quiz-tickets/ticket-store_en.png" />
+
+> You can exchange points for tickets anytime, even after the limited-time missions end.
 
 Have feedback or suggestions? Let us know through the **Idea Box** in the app.
 
