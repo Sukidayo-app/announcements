@@ -7,22 +7,26 @@ published: true
 
 ¡Hola! Somos el equipo de Riamo.
 
-A partir del 20 de diciembre llegan las Misiones de Año Nuevo, un evento por tiempo limitado para recordar el año en pareja. ¡Esperamos que lo disfruten!
+¡Ya casi termina 2026! ¿Cómo fue este año para ustedes? Preparamos unas misiones especiales para que puedan recordarlo en pareja. ✨ ¡Ahora también pueden usar sus Puntos Riamo para conseguir tickets de test de pareja!
 
-## 🎁 Completen las Misiones de Año Nuevo para ganar un ticket
+Diviértanse recordando el año juntos, ganen puntos y disfruten decorando su habitación y haciendo tests de pareja.
+
+## Completen las misiones por tiempo limitado y ganen un ticket 🎫
 
 **Fechas del evento: del 20 de diciembre de 2026 a las 00:00 al 31 de diciembre a las 23:59 (hora de Japón).**
 
-Durante el evento también podrán hacer el test de pareja **«Nuestro 2026»** gratis, sin usar ningún ticket. Cuando empiece el evento, consulten la app para descubrir las misiones.
+Durante el evento también podrán hacer el test de pareja **«Nuestro 2026»** gratis, sin usar ningún ticket.
 
 Completen todas las misiones del evento y recojan los puntos de cada una para conseguir **un ticket de test de pareja que ambos podrán usar**.
+
+Consulten la lista de misiones para descubrir en qué consiste cada una.
 
 > Las misiones por tiempo limitado no aparecen si aún no se han completado las Misiones de principiante.<br>
 > Recojan los puntos y el ticket antes de que termine el evento. Después ya no podrán recibirlos.
 
-## 💎 También pueden canjear sus Puntos Riamo por tickets
+## ¡Consigan tickets con Puntos Riamo! 💎
 
-Además del ticket que pueden ganar con las misiones, ahora pueden **canjear los Puntos Riamo que han acumulado juntos por tickets de test de pareja**. Guarden los puntos que ganen con las misiones y úsenlos para hacer un test que les interese.
+Ahora pueden canjear los Puntos Riamo que han acumulado juntos por tickets de test de pareja.
 
 1. Abre **Test de pareja** y toca el saldo de tickets en la esquina superior derecha.
 2. En la pantalla de compra de tickets, toca **«Canjear con Puntos Riamo»**.
