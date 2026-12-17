@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "【Aviso】Misiones de Año Nuevo desde el 20 de diciembre y canje de Puntos Riamo por tickets 🎉"
+title: "【Aviso】Llegan las misiones por tiempo limitado y el canje de tickets 🎉"
 date: 2026-12-17
 published: true
 ---
@@ -11,7 +11,7 @@ published: true
 
 Diviértanse recordando el año juntos, ganen puntos y disfruten decorando su habitación y haciendo tests de pareja.
 
-## Completen las misiones por tiempo limitado y ganen un ticket 🎫
+## 🎁 Completen las misiones por tiempo limitado y ganen un ticket
 
 **Fechas del evento: del 20 de diciembre de 2026 a las 00:00 al 31 de diciembre a las 23:59 (hora de Japón).**
 
@@ -24,9 +24,11 @@ Consulten la lista de misiones para descubrir en qué consiste cada una.
 > Las misiones por tiempo limitado no aparecen si aún no se han completado las Misiones de principiante.<br>
 > Recojan los puntos y el ticket antes de que termine el evento. Después ya no podrán recibirlos.
 
-## ¡Consigan tickets con Puntos Riamo! 💎
+## 🔄 ¡Consigan tickets con Puntos Riamo!
 
-Ahora pueden canjear los Puntos Riamo que han acumulado juntos por tickets de test de pareja.
+Ya pueden canjear sus Puntos Riamo compartidos por tickets de test de pareja. ✨
+
+> El canje de puntos por tickets seguirá disponible después de que terminen las misiones por tiempo limitado.
 
 1. Abre **Test de pareja** y toca el saldo de tickets en la esquina superior derecha.
 2. En la pantalla de compra de tickets, toca **«Canjear con Puntos Riamo»**.

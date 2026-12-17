@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "【Announcement】New Year Missions start Dec. 20 — and you can now trade points for quiz tickets 🎉"
+title: "【Announcement】Limited-time missions and ticket exchange are here 🎉"
 date: 2026-12-17
 published: true
 ---
@@ -11,7 +11,7 @@ Hi! This is the Riamo team.
 
 Have fun looking back on your year together as you earn points, redecorate your room, and enjoy Couple Quizzes.
 
-## Complete the limited-time missions to earn a ticket 🎫
+## 🎁 Complete the limited-time missions to earn a ticket
 
 **Event dates: December 20 at 12:00 a.m. through December 31 at 11:59 p.m., 2026 (Japan Standard Time)**
 
@@ -24,9 +24,11 @@ See what each mission is about in the mission list.
 > The limited-time missions won't appear until you've finished the Beginner Missions.<br>
 > Claim your points and ticket before the event ends. You can't claim them afterward.
 
-## Get tickets with Riamo Points! 💎
+## 🔄 Get tickets with Riamo Points!
 
-You can now exchange the Riamo Points you've saved up together for Couple Quiz tickets.
+You can now exchange the Riamo Points you've saved up together for Couple Quiz tickets. ✨
+
+> You can exchange points for tickets anytime, even after the limited-time missions end.
 
 1. Open **Couple Quizzes** and tap your ticket balance in the top-right corner.
 2. On the ticket purchase screen, tap **Exchange with Riamo Points**.
