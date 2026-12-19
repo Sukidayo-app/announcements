@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "【Aviso】Las misiones por tiempo limitado empiezan el 20 de diciembre y ya pueden canjear tickets 🎉"
+title: "【Aviso】¡Las misiones por tiempo limitado empiezan el 20 de diciembre! Ya pueden canjear tickets también 🎉"
 date: 2026-12-19
 published: true
 ---

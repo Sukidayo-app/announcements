@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "【Announcement】Limited-time missions start Dec. 20, and ticket exchange is now available 🎉"
+title: "【Announcement】Limited-time missions start Dec. 20! Ticket exchange is now available too 🎉"
 date: 2026-12-19
 published: true
 ---
