@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "【Announcement】Limited-time missions and ticket exchange are here 🎉"
-date: 2026-12-20
+title: "【Announcement】Limited-time missions start Dec. 20, and ticket exchange is now available 🎉"
+date: 2026-12-19
 published: true
 ---
 
@@ -19,7 +19,7 @@ During the event, you can also take **Our 2026 Recap** for free, no ticket neede
 
 Complete all the event missions and claim the points for each one to earn **one Couple Quiz ticket to share with your partner**.
 
-See what each mission is about in the mission list.
+Once the event starts, check the mission list to see what each mission is about.
 
 > The limited-time missions won't appear until you've finished the Beginner Missions.<br>
 > Claim your points and ticket before the event ends. You can't claim them afterward.

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "【Aviso】Llegan las misiones por tiempo limitado y el canje de tickets 🎉"
-date: 2026-12-20
+title: "【Aviso】Las misiones por tiempo limitado empiezan el 20 de diciembre y ya pueden canjear tickets 🎉"
+date: 2026-12-19
 published: true
 ---
 
@@ -19,7 +19,7 @@ Durante el evento también podrán hacer el test de pareja **«Nuestro 2026»** 
 
 Completen todas las misiones del evento y recojan los puntos de cada una para conseguir **un ticket de test de pareja que ambos podrán usar**.
 
-Consulten la lista de misiones para descubrir en qué consiste cada una.
+Cuando empiece el evento, consulten la lista de misiones para descubrir en qué consiste cada una.
 
 > Las misiones por tiempo limitado no aparecen si aún no se han completado las Misiones de principiante.<br>
 > Recojan los puntos y el ticket antes de que termine el evento. Después ya no podrán recibirlos.
